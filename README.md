@@ -14,7 +14,7 @@ Low-level tools, minimalist game engines, and CLI utilities built with **Go**, *
 
 * [**GoDeflateCompression**](https://github.com/RoyS122/GoDeflateCompression) - Deflate (LZ77 + Huffman) implementation written in Go.
 * [**MetaGo**](https://github.com/RoyS122/MetaGo) - Go package to read and write metadata on image files.
-* [**GoStampCLI**](https://github.com/RoyS122/GoStampCLI) - Optimized image compression and watermarking tool written in Go.
+* [**GoStampCLI**](https://github.com/RoyS122/GoStamp-CLI) - Optimized image compression and watermarking tool written in Go.
 
 ### Game Development
 
